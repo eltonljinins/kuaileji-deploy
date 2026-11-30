@@ -1,0 +1,17 @@
+# 任何机器的真实凭据与节点清单，永不入库
+nodes.txt
+links.txt
+creds.txt
+cf.json
+state.json
+config*.json
+*.muse-github-snapshot-sync.json
+
+# 二进制与本地环境
+*.tar.gz
+.venv/
+bin/
+
+# 编辑器/系统杂项
+.DS_Store
+*.swp
